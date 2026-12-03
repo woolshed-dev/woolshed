@@ -509,7 +509,7 @@ Close an overlay (default: the top dialog or popup).
 
 ## `browser.open`
 
-Open a web page in the Browser pane: url (`5173` and `localhost:5173` mean http://localhost:5173), in the page shown already (default), page `id` (made with that id when there's none), or a new one (new: true); place "right" (default), "down", "tab" or "none" (no pane: for agents). Waits for it to load; answers with its id, url and title. The pages run in an installed Chrome, Chromium, Edge or Brave, headless.
+Open a web page in the Browser pane: url (`5173` and `localhost:5173` mean http://localhost:5173; a local page, PDF or picture by its path or file:// address), in the page shown already (default), page `id` (made with that id when there's none), or a new one (new: true); place "right" (default), "down", "tab" or "none" (no pane: for agents), beside `pane` (default: the focused one). Waits for it to load; answers with its id, url and title. The pages run in an installed Chrome, Chromium, Edge or Brave, headless. in: "yours" (or a connected browser's name: "chrome", "firefox") opens a tab in the person's own browser instead, through the Woolshed extension: its id (chrome-412) then works with the other browser.* commands but eval, viewport, pick and console, and the person is asked before an agent first uses each site.
 
 | Argument | Required |
 |---|---|
@@ -518,6 +518,8 @@ Open a web page in the Browser pane: url (`5173` and `localhost:5173` mean http:
 | `place` | no |
 | `new` | no |
 | `timeout` | no |
+| `pane` | no |
+| `in` | no |
 
 ## `browser.navigate`
 
@@ -611,6 +613,18 @@ Scroll the page: by dy/dx CSS pixels (default: most of a screen down) at x, y; t
 | `text` | no |
 | `id` | no |
 
+## `browser.fill`
+
+Set a form field at once: a text field's value (input and change events fire), a select's option (by value or the text shown), or a checkbox or radio (value true or false). The field by ref (from browser.tree), CSS selector, or into: its label, placeholder or name.
+
+| Argument | Required |
+|---|---|
+| `value` | yes |
+| `ref` | no |
+| `selector` | no |
+| `into` | no |
+| `id` | no |
+
 ## `browser.text`
 
 The page's text as a person reads it (or one element's, by CSS selector). `woolshed do` prints it as it is.
@@ -698,7 +712,7 @@ Ask the person to point at an element in the Browser pane and wait (timeout in m
 
 ## `browser.ls`
 
-The open pages: id, url, title, whether a pane shows it, and which one commands use by default (current).
+The open pages: id, url, title, whether a pane shows it, and which one commands use by default (current); tabs agents may use in the person's own browser too (with `in`: the browser), and the browsers connected through the Woolshed extension (browsers: name, and stopped when the person pressed Stop).
 
 No arguments.
 

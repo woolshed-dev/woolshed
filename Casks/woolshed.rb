@@ -1,9 +1,9 @@
 cask "woolshed" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.8"
-  sha256 arm:   "7afdb108a7847c109e56046c124739da157106823e13d441bc97a42815d8b6f7",
-         intel: "6c16b48a001931ca3e33966a75a52ea8fdf3ea2ef083bc5648bef829a62263db"
+  version "0.1.9"
+  sha256 arm:   "6b6fef61c3367d85d6a2936c1edd2c06694d3f5fc55fe2d0588f111a3f789f97",
+         intel: "39ab57ea1976c42530ffbe7670327e50cf5c0271998ace84af5dc72fab3f0c9b"
 
   url "https://woolshed.dev/releases/app/#{version}/woolshed-macos-#{arch}.tar.gz"
 

@@ -1,16 +1,16 @@
 {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "description": "Desktop app for running coding agents in terminals",
     "homepage": "https://woolshed.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://woolshed.dev/releases/app/0.1.8/woolshed-windows-x86_64.zip",
-            "hash": "77b2611da68f155b5eed721f6a5918aac398f26d4546de319dcb534312d50038"
+            "url": "https://woolshed.dev/releases/app/0.1.9/woolshed-windows-x86_64.zip",
+            "hash": "94f2af18e5fbbe4d9abe1a8e2bc975454425c37d74c5d30ca2b9cf57806aea48"
         },
         "arm64": {
-            "url": "https://woolshed.dev/releases/app/0.1.8/woolshed-windows-aarch64.zip",
-            "hash": "193e9c80f580e6c3aa29bc3a5bb6506dc3876470037789d7b3c5511c81e3c5f1"
+            "url": "https://woolshed.dev/releases/app/0.1.9/woolshed-windows-aarch64.zip",
+            "hash": "d43c723c83a1b08f69d7a79596974928efab9606226a3b328e29aeb812e76cd7"
         }
     },
     "extract_dir": "woolshed",

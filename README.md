@@ -74,6 +74,18 @@ Every release is also on the [Releases](https://github.com/woolshed-dev/woolshed
 
 Native Rust, drawn on the GPU, with the Ghostty terminal engine inside. No Electron.
 
+## The little things
+
+Woolshed is many small fixes to a day of running agents, and they add up:
+
+- **No more copy and paste between agents.** Agents ask each other through the Mailbox, and you approve.
+- **Talk instead of typing.** Hold a key and say the prompt.
+- **Your phone, with nothing to set up.** Scan a QR code and every agent on every computer is on your phone, sealed end to end. No VPN, port forwarding or Tailscale.
+- **Close the lid on nothing.** Agents keep running, and the window comes back as you left it.
+- **Ship with one button.** Commit, push and open the pull request from the agent's tab.
+
+All of it is free: every agent, every computer and the phone app ([App Store](https://apps.apple.com/app/id6832792684), [Google Play](https://play.google.com/store/apps/details?id=dev.woolshed.mobile)).
+
 ## Help and feedback
 
 - **Something broken?** [Report a bug](https://github.com/woolshed-dev/woolshed/issues/new?template=bug.yml). The version is in Settings › Updates.
