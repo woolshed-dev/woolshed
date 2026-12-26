@@ -377,6 +377,38 @@ Search the focused terminal's screen and scrollback; the find bar and query stay
 
 No arguments.
 
+## `terminal.hints`
+
+Keyboard hints: a short label of letters over every link-like thing on a terminal's screen (default: the focused one): links, files that exist, git hashes, IP addresses, terminal addresses. Typing a label copies that text; Shift with its last letter opens it, as Cmd-click (Ctrl-click) would; Backspace takes a letter back; Esc or any other key leaves. Calling again hides them. Answers each label, its text and kind (link, file, hash, address, terminal).
+
+| Argument | Required |
+|---|---|
+| `terminal` | no |
+
+## `terminal.mark_prev`
+
+Scroll a terminal (default: the focused one) to the previous command: the nearest mark above the top of the view (on the live screen, above the cursor: the command just run), put at the top. Marks are the rows a shell marks as its prompt (OSC 133) and the rows the person pressed Enter on in that terminal (agents like Claude Code and Codex mark nothing themselves); they move with the text and go when it leaves the history. Answers moved and the mark's line.
+
+| Argument | Required |
+|---|---|
+| `terminal` | no |
+
+## `terminal.mark_next`
+
+Scroll a terminal (default: the focused one) to the next command's mark, as terminal.mark_prev does; past the last, to the live screen.
+
+| Argument | Required |
+|---|---|
+| `terminal` | no |
+
+## `terminal.copy_output`
+
+Copy one command's output: the rows after the mark at or above the top of a terminal's view (default: the focused one; after a jump, the mark jumped to) up to the next mark, without the command line itself. They stay selected, showing what was copied. Answers the text.
+
+| Argument | Required |
+|---|---|
+| `terminal` | no |
+
 ## `agent.focus`
 
 Show an agent (sub-agents too). When another window shows it, that window comes to the front and focuses it.
